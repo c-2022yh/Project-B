@@ -8,9 +8,6 @@
 #include "CIrcleCollider.h"
 
 
-
-
-
 void GameScene::Initialize()
 {
 
